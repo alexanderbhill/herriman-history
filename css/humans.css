@@ -1,0 +1,38 @@
+/* Humans of Herriman page */
+.kicker{font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:.6em}
+.hoh-intro{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:center}
+.hoh-intro h1{max-width:none}
+.hoh-intro .cover{width:100%;max-width:360px;justify-self:end;border-radius:6px;box-shadow:0 14px 40px rgba(18,63,112,.22);transform:rotate(1.5deg)}
+@media(max-width:860px){.hoh-intro{grid-template-columns:1fr}.hoh-intro .cover{display:none}}
+.stats{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats li{padding:20px 14px;text-align:center;color:var(--slate);font-size:.95rem;border-left:1px solid var(--line)}.stats li:first-child{border-left:0}
+.stats b{display:block;font:400 2.3rem/1.1 var(--display);color:var(--navy)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.stats li{border-left:0;border-top:1px solid var(--line)}.stats li:nth-child(-n+2){border-top:0}.stats li:last-child{grid-column:1/-1}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:26px 0 24px}
+.chips button{font:600 .95rem var(--body);padding:.5em 1em;min-height:42px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chips button:hover{border-color:var(--blue)}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.vcount{margin-left:auto;color:var(--slate);font-size:.92rem}
+.voices{columns:3;column-gap:22px}@media(max-width:1000px){.voices{columns:2}}@media(max-width:640px){.voices{columns:1}}
+.voice{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 24px 20px;margin:0 0 22px;display:flex;flex-direction:column}
+.voice .tag{align-self:flex-start;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);background:var(--blue-lt);border-radius:4px;padding:.2em .55em}
+.voice blockquote{margin:14px 0 16px;position:relative}
+.voice blockquote p{margin:0;font-size:1.02rem;line-height:1.6}
+.voice blockquote:before{content:"\201C";font:400 3.2rem/1 var(--display);color:var(--sky);position:absolute;left:-6px;top:-18px;opacity:.7}
+.voice blockquote p{text-indent:.9em}
+.voice figcaption{border-top:1px solid var(--line);padding-top:12px}
+.voice figcaption b{display:block;font:400 1.25rem/1.2 var(--display)}
+.voice figcaption span{display:block;color:var(--slate);font-size:.9rem;margin-top:2px}
+.vacts{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:12px;font-size:.9rem}
+.vacts a{font-weight:600}
+.tbtn{font:600 .9rem var(--body);background:none;border:0;padding:0;color:var(--blue);cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:32px}
+.note{color:var(--slate);font-size:.92rem;margin-top:6px}
+.howaside{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 28px;align-self:start;position:sticky;top:96px}
+@media(max-width:860px){.howaside{position:static}}
+.qs{margin:18px 0 22px}.qs dt{font-weight:700;color:var(--navy);margin-top:12px}.qs dd{margin:2px 0 0}
+.steps{list-style:none;padding:0;margin:28px 0 0;border-left:3px solid var(--sky);max-width:760px}
+.steps li{position:relative;padding:0 0 24px 28px}.steps li:before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.steps b{display:block;font:400 1.25rem/1.3 var(--display);color:var(--navy)}.steps span{color:var(--ink)}
+.said{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}@media(max-width:760px){.said{grid-template-columns:1fr}}
+.said blockquote{margin:0;background:var(--paper);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:18px 22px}
+.said p{margin:0;font-size:1.02rem}

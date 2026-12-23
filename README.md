@@ -12,6 +12,7 @@ The history of Herriman, Utah, from a clear creek and three log cabins to a city
 | `story.html` | The story, one year at a time, with a photo for each |
 | `walk.html` | The History Walk on a Google map, with audio and I Spy clues |
 | `people.html` | Founders and neighbors |
+| `humans.html` | *Humans of Herriman*: how the oral history project came to be, and excerpts from the interviews |
 | `artifacts.html` | Letters, maps, signs, buildings, and the 1997 and 2019 aerial photos |
 | `trail.html`, `sheep.html`, `ditch.html` | Games: The Locust Trail, Bring in the Sheep, and Water Turn |
 | `resources.html` | Games, printables, quiz, myths, class questions, and research links |
@@ -29,6 +30,9 @@ js/scene.js             the moving picture behind the year slider
 js/scene-data.js        streets, creek, houses, and landmarks, placed from real coordinates
 js/walk-data.js         the six walk stops: text, coordinates, clues
 js/walk.js              the map and pins
+js/humans-data.js       Humans of Herriman excerpts, quoted from the published book, with page numbers
+js/humans.js            excerpt cards, theme filter, Spanish/English toggle
+css/humans.css          styles for the Humans of Herriman page
 js/artifacts-data.js    titles, notes, and credits for the artifacts
 js/quiz.js              quiz questions
 js/trail.js, js/sheep.js, js/ditch.js   the games (styles are in css/games.css)
@@ -64,6 +68,9 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 - “[Herriman, UFA break ground on Fire Station 103](https://www.herrimanjournal.com/2025/11/12/552765/herriman-ufa-break-ground-on-fire-station-103),” *Herriman Journal*, November 12, 2025.
 - “[National Guard Takes Blame for Utah Wildfire](https://www.npr.org/2010/09/20/129986485/national-guard-takes-blame-for-utah-wildfire),” NPR, September 20, 2010; and [KSL.com](https://www.ksl.com/article/28939769/five-property-owners-file-lawsuit-over-2010-fire), 2014.
 - U.S. Census Bureau, decennial censuses for 2000, 2010, and 2020, and the 2025 estimate; University of Utah Gardner Institute, [2020 census fact sheet](https://gardner.utah.edu/wp-content/uploads/C2020-Counties-FS-Aug2021.pdf).
+- *Humans of Herriman* project plan (May 2025), working notes, and Utah Humanities oral history grant final report (grant OH25.11, 2026). Project history, interview questions, interview counts, launch event, and student survey comments on the Humans of Herriman page.
+- U.S. Census Bureau, [QuickFacts: Herriman city, Utah](https://www.census.gov/quickfacts/fact/table/herrimancityutah,US/PST045224); Kem C. Gardner Policy Institute, [Utah's Hispanic or Latino population fact sheet](https://d36oiwf74r1rap.cloudfront.net/wp-content/uploads/2024/07/Hispanic-FS-July2024.pdf), July 2024 (427% growth, 2010–2020).
+- "[Herriman demonstration at City Hall](https://www.abc4.com/news/wasatch-front/herriman-demonstration-city-hall/)," ABC4, 2025.
 - *Humans of Herriman* (Friends of Herriman, 2026). School closure, cemetery, and incorporation memories.
 - “[New recreation center opens in Herriman](https://www.deseret.com/2011/3/18/20370465/photos-new-recreation-center-open-in-herriman),” *Deseret News*, March 18, 2011.
 - U.S. Geological Survey, [3D Elevation Program](https://www.usgs.gov/3d-elevation-program) and National Map imagery; U.S. Census Bureau, TIGER/Line roads and water, 2025. Used to draw the home page scene.

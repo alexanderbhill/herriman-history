@@ -2,16 +2,19 @@
 
 **Live site:** https://herrimanhistory.alexanderbhill.com
 
-Herriman History tells the story of Herriman, Utah, from the three log cabins of Butterfield Settlement in 1851 to the city of today. It's a project of [Friends of Herriman](https://www.friendsofherriman.org/), the nonprofit supporting parks, trails, arts and culture in Herriman.
+Herriman History tells the story of Herriman, Utah, as one narrative arc in five chapters, from Butterfield Creek and Fort Herriman to the *Humans of Herriman* book and the voices of a growing community. It's a project of [Friends of Herriman](https://www.friendsofherriman.org/), the nonprofit supporting parks, trails, arts and culture in Herriman.
 
-The site includes:
+The chapters:
 
-- **The Story:** Herriman's history from settlement to the building boom
-- **Timeline** and **Myth or Fact** quiz
-- **People:** the founders and longtime residents who shaped the town
-- **Then & Now:** aerial photos from 1977, 1997 and 2019
-- **The Herriman History Walk:** a six-stop self-guided tour of Main Street and Pioneer Street, with a full narration script, a Listen button, I Spy clues for kids and a printable I Spy sheet
-- **Kids** activities, **The Book**, and ways to get involved
+- **Prologue — The creek:** Native foothills, Butterfield Settlement, and Mary Jane Parker Butterfield
+- **1 · Fort Herriman (1851–1858):** the fort, its square, and Myth or Fact
+- **2 · A small town on Pioneer Street (1858–1999):** the Butterfield Tunnel water fight, Jeannette Crane, Bert Crane, and the people behind the street names
+- **Interlude — The Herriman History Walk:** a six-stop self-guided tour of Main Street and Pioneer Street, with narration, Listen buttons, I Spy clues, and printable sheets
+- **3 · Fields to rooftops (1999–today):** incorporation, verified Census growth, the Then & Now aerial slider, the 2010 fire and Herriman High, Real Academy, and women governing the boom
+- **4 · Voices of a growing community:** the *Humans of Herriman* finale (61 interviews, 13 countries, 37 student historians), kids' quiz and pioneer games
+- **Appendices:** full timeline, photo box, research links, ways to get involved, and credits/sources
+
+The blue covered-wagon logo (`logo.svg`, `favicon.svg`) is an original drawing inspired by the wagon on Herriman's former city flag.
 
 ## How it's built
 
@@ -19,11 +22,14 @@ It's a single static page with no build step and no dependencies.
 
 ```
 index.html      the whole site: HTML, CSS and JavaScript
+favicon.svg     blue-wagon site icon (simplified for small sizes)
+logo.svg        blue-wagon logo mark
+og-image.svg    social sharing image
 images/         34 historical photos and documents (see Photo credits below)
 README.md       this file
 ```
 
-Fonts load from Google Fonts (Zilla Slab and Public Sans). Walk progress is saved in the visitor's own browser only.
+Fonts load from Google Fonts (Newsreader and Public Sans). Walk progress is saved in the visitor's own browser only.
 
 ## Making changes and deploying
 
@@ -60,6 +66,14 @@ Photo credits live in the `PHOTOS` list near the top of the page's script. The g
 - Herriman Historical Committee collected histories; recollections from longtime residents and local historian Claudia Bowles.
 - U.S. Census Bureau, 2000 Census and QuickFacts.
 - Humans of Herriman oral history project ([Friends of Herriman](https://www.friendsofherriman.org/culture/humans-of-herriman/), 2026).
+- Utah History to Go, American Indian history (Northwestern Shoshone, Sagwitch and Bear Hunter, 1847); Treaty with the Ute, 1865 (Spanish Fork, unratified); Utah Division of Indian Affairs, Tribal Nations. The prologue invites tribal review and does not assign Butterfield Canyon to one tribal community.
+- Butterfield Tunnel history compiled from newspapers and the EPA Kennecott record of decision (UtahRails); Utah Supreme Court irrigation decision, July 19, 1902 (40% irrigation / 60% mine).
+- R.L. Polk & Co., *Utah State Gazetteer and Business Directory* (1900), Herriman entry (Jeannette Crane, postmaster); Utah State Archives, Herriman School registers, Series 27951 (1893–1972).
+- *Pioneer Magazine*, March–April 1975, on Albert J. Crane (Internet Archive).
+- Herriman Journal: 25th anniversary of incorporation (2024; publish "June 1999" — exact day conflicts between sources), Sherrie Ohrn (2026), Terrah Anderson appointment (2025).
+- U.S. Census Bureau: 2000 (1,523), 2010 (21,785), 2020 (55,144), July 1, 2025 estimate (63,282), ACS 2020–24 via QuickFacts.
+- Machine Gun Fire reporting (FireRescue1, 2010; 1,652 homes evacuated, three destroyed); Jordan School District (Herriman High opened fall 2010); Real Salt Lake (Zions Bank Stadium opened April 30, 2018).
+- *Humans of Herriman* finale figures: 61 interviews collected, 13 countries, ages high-school to 88, 37 student historians, 300+ transcript pages with audio archived at the Utah Historical Society, about 60 stories compiled in the book, launched January 28, 2026 at Herriman City Hall. No price is published — sources conflict (free via Friends / free at City Hall while supplies lasted / available for purchase); the site points readers to Friends of Herriman for current availability.
 - Friends of Herriman, "History Walk" plan and "Ten-Year Herriman History Master Plan" (working documents).
 
 ### Photo credits

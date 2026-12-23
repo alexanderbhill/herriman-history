@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Blue covered wagon"><path d="M7 36V24C7 13 15 6 27 5h12c11 1 18 8 18 19v12z" fill="#1D7FC4"/><path d="M17 35V20c0-7 3-12 8-14M29 35V16c0-5 1-9 3-11M41 35V17c0-5-1-9-3-11M51 35V22c0-6-2-10-6-13" fill="none" stroke="#F7F2E7" stroke-width="3.4" stroke-linecap="round"/><rect x="4" y="36" width="56" height="6" rx="2" fill="#143653"/><path d="M52 42l9 6" stroke="#143653" stroke-width="4" stroke-linecap="round"/><circle cx="18" cy="51" r="9" fill="#F7F2E7" stroke="#1D4E79" stroke-width="4"/><circle cx="45" cy="49" r="11" fill="#F7F2E7" stroke="#1D4E79" stroke-width="4"/><path d="M18 43v16M10 51h16M45 39v20M35 49h20" stroke="#1D4E79" stroke-width="2.6" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 145" role="img" aria-label="Herriman pioneer wagon"><!-- Herriman pioneer wagon, traced from the former city flag: three-quarter view, striped canopy, rear oval opening, tongue left, three spoked wheels -->
+<g>
+  <path d="M6 104 L76 96 L76 104 L30 110 Z" fill="#2E8FE6"/>
+  <path d="M56 88 L224 88 L224 114 L94 114 L56 104 Z" fill="#2E8FE6"/>
+  <path d="M190 88 L190 114" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M56 90 L56 50 Q56 20 92 16 L178 16 Q210 18 212 50 L212 90 Z" fill="#2E8FE6"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+    <path d="M80 92 C74 62 78 34 94 17"/>
+    <path d="M107 92 C101 60 105 32 121 16"/>
+    <path d="M134 92 C128 60 132 32 148 16"/>
+    <path d="M160 92 C155 62 159 34 174 17"/>
+  </g>
+  <ellipse cx="198" cy="53" rx="25" ry="37" fill="#2E8FE6"/>
+  <ellipse cx="203" cy="60" rx="9.5" ry="19" fill="#FFFFFF"/>
+  <g stroke="#2E8FE6" stroke-width="2.6"><circle cx="80" cy="114" r="15" fill="#FFFFFF"/><line x1="80" y1="114" x2="93.8" y2="114.0"/><line x1="80" y1="114" x2="89.8" y2="123.8"/><line x1="80" y1="114" x2="80.0" y2="127.8"/><line x1="80" y1="114" x2="70.2" y2="123.8"/><line x1="80" y1="114" x2="66.2" y2="114.0"/><line x1="80" y1="114" x2="70.2" y2="104.2"/><line x1="80" y1="114" x2="80.0" y2="100.2"/><line x1="80" y1="114" x2="89.8" y2="104.2"/><circle cx="80" cy="114" r="3.6" fill="#2E8FE6" stroke="none"/></g>
+  <g stroke="#2E8FE6" stroke-width="2.6"><circle cx="134" cy="112" r="22" fill="#FFFFFF"/><line x1="134" y1="112" x2="154.2" y2="112.0"/><line x1="134" y1="112" x2="148.3" y2="126.3"/><line x1="134" y1="112" x2="134.0" y2="132.2"/><line x1="134" y1="112" x2="119.7" y2="126.3"/><line x1="134" y1="112" x2="113.8" y2="112.0"/><line x1="134" y1="112" x2="119.7" y2="97.7"/><line x1="134" y1="112" x2="134.0" y2="91.8"/><line x1="134" y1="112" x2="148.3" y2="97.7"/><circle cx="134" cy="112" r="3.6" fill="#2E8FE6" stroke="none"/></g>
+  <g stroke="#2E8FE6" stroke-width="2.6"><circle cx="206" cy="118" r="17" fill="#FFFFFF"/><line x1="206" y1="118" x2="221.6" y2="118.0"/><line x1="206" y1="118" x2="217.1" y2="129.1"/><line x1="206" y1="118" x2="206.0" y2="133.6"/><line x1="206" y1="118" x2="194.9" y2="129.1"/><line x1="206" y1="118" x2="190.4" y2="118.0"/><line x1="206" y1="118" x2="194.9" y2="106.9"/><line x1="206" y1="118" x2="206.0" y2="102.4"/><line x1="206" y1="118" x2="217.1" y2="106.9"/><circle cx="206" cy="118" r="3.6" fill="#2E8FE6" stroke="none"/></g>
+</g></svg>

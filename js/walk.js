@@ -23,6 +23,19 @@
     function ready(){if(fin||id!==token)return;fin=true;place();pins.style.opacity=1;box.querySelectorAll('iframe').forEach(function(o){if(o!==f)o.remove();});}
     f.addEventListener('load',function(){setTimeout(ready,900);});setTimeout(ready,3500);}
   function close(i){return {ll:S[i].ll,z:18};}
+  /* Narrator: always an English voice, and an old-sounding one when the device has it
+     (Apple's "Grandpa", then other deep US male voices). Rate and pitch slowed for an old-timer's drawl. */
+  var V=null;
+  function voice(){
+    if(!talk)return null; if(V)return V;
+    var all=speechSynthesis.getVoices().filter(function(x){return /^en(-|_|$)/i.test(x.lang);});
+    if(!all.length)return null;
+    var want=[/grandpa/i,/\bfred\b/i,/ralph/i,/guy/i,/davis/i,/david/i,/mark/i,/aaron/i,/alex\b/i,/daniel/i,/male/i];
+    var us=all.filter(function(x){return /en[-_]US/i.test(x.lang);});
+    for(var i=0;i<want.length;i++){var m=us.filter(function(x){return want[i].test(x.name);})[0]||all.filter(function(x){return want[i].test(x.name);})[0];if(m)return V=m;}
+    return V=us[0]||all[0];
+  }
+  if(talk&&speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',function(){V=null;voice();});
   function stop(){if(talk)speechSynthesis.cancel();}
   function show(i,zoom){cur=i;stop();var s=S[i];
     panel.innerHTML='<img class="ph" src="/images/'+s.img+'.jpg" alt="'+s.alt+'"><div class="b"><div class="n">Stop '+(i+1)+' of '+S.length+'</div><h3>'+s.n+'</h3><p class="ad">'+s.a+'</p><p>'+s.t+'</p>'+
@@ -34,7 +47,7 @@
     panel.querySelector('#read').onclick=function(){document.getElementById('stop-'+(i+1)).open=true;};
     panel.querySelector('input').onchange=function(e){done=done.filter(function(x){return x!==i;});if(e.target.checked)done.push(i);try{localStorage.setItem(KEY,JSON.stringify(done));}catch(x){}place();};
     var b=panel.querySelector('#say');if(b)b.onclick=function(){if(b.dataset.on){stop();b.dataset.on='';b.textContent='Listen';return;}stop();b.dataset.on='1';b.textContent='Stop';
-      var parts=[s.n+'.'].concat(s.s,['I spy. '+s.spy.replace(/_+/g,'blank')]);parts.forEach(function(p,k){var u=new SpeechSynthesisUtterance(p);u.rate=.96;if(k===parts.length-1)u.onend=function(){b.dataset.on='';b.textContent='Listen';};speechSynthesis.speak(u);});};
+      var parts=[s.n+'.'].concat(s.s,['I spy. '+s.spy.replace(/_+/g,'blank')]);parts.forEach(function(p,k){var u=new SpeechSynthesisUtterance(p);u.lang='en-US';var v=voice();if(v)u.voice=v;u.rate=.86;u.pitch=.78;if(k===parts.length-1)u.onend=function(){b.dataset.on='';b.textContent='Listen';};speechSynthesis.speak(u);});};
     if(zoom)load(close(i));else if(view)place();}
   document.getElementById('mAll').onclick=function(){load(fit());};
   document.getElementById('mSat').onclick=function(e){sat=!sat;e.target.textContent=sat?'Map':'Satellite';load(view);};

@@ -3,8 +3,6 @@
    interview recordings. p = page in downloads/humans-of-herriman.pdf.
    Spanish excerpts carry an English translation made for this site. */
 window.HOH = [
-  {n:"James", tag:"old", who:"Born and raised in Herriman", p:5,
-   q:"Kids would go out in the morning, especially in the summer, and not come back until dinner time, and no one really worried about you, and your parents didn't really care that you were gone until you were supposed to be back. So, it was a much different time. It was a good time."},
   {n:"James", tag:"old", who:"On why his father pushed to incorporate in 1999", p:7,
    q:"My dad was very committed to his way of life, and he often told us that he felt compelled to move forward because he didn't want to meet his ancestors on the other side and have to explain why he let, you know, our history just fade into part of Riverton."},
   {n:"Laura", tag:"old", who:"Descendant of Thomas Butterfield", p:36,
@@ -33,11 +31,9 @@ window.HOH = [
   {n:"Catalina", tag:"arriving", who:"From Chile, three and a half years in the U.S.", p:51, lang:"es",
    q:"Al final del d\u00eda la cultura es parte de qui\u00e9n t\u00fa eres, y no est\u00e1 bien que lo rechaces para intentar encajar en un lugar. Ese lugar deber\u00eda estar abierto a ti y a todo lo que traes contigo, que es tu cultura, tus tradiciones y todo.",
    en:"At the end of the day, culture is part of who you are, and it isn't right to reject it to try to fit in somewhere. That place should be open to you and to everything you bring with you: your culture, your traditions, all of it."},
-  {n:"Max", tag:"neighbors", who:"Mountain Ridge football's 12th man", p:21,
-   q:"One of my favorite things every year is to go to the Herriman Parade. They should televise that thing! Utah is a beautiful place. If you want to come here for vacation, you've come to the right place. People are missing out."},
   {n:"Annika", tag:"advice", who:"Grew up in Herriman", p:61,
    q:"I would describe Herriman as full of really kind people, really close-knit, and innovative. People are really motivated to do things. There's lots of small businesses that start up, and a lot of people are really supportive of small businesses, too."},
-  {n:"Sherrie", tag:"advice", who:"Herriman City Council member for eight years", p:32,
+  {n:"Sherrie", tag:"advice", who:"Served on the Herriman City Council", p:32,
    q:"I would tell you that there is no occupation in the world that will replace a good person. So, when somebody asks you what you want to be, tell them you want to be a good person."},
   {n:"Sebastian", tag:"arriving", who:"Moved from Chile six years ago", p:62,
    q:"I feel like I fit here in the United States. I just really like the people here. They're just, especially in Utah and at this school, all my friends are very nice and caring about each other."},

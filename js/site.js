@@ -12,3 +12,5 @@
     addEventListener('keydown',function(e){if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d&&chs[cur+d]){e.preventDefault();chs[cur+d].scrollIntoView();}});
   }
 })();
+/* Re-align #section links after images finish loading and shift the layout. */
+addEventListener('load',function(){var h=location.hash.slice(1);if(!h)return;var t=document.getElementById(h);if(t&&t.tagName!=='DIALOG'&&!t.closest('dialog'))t.scrollIntoView();});

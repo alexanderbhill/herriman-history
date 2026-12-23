@@ -11,7 +11,6 @@ The history of Herriman, Utah, from a clear creek and three log cabins to a city
 | `index.html` | Splash with the year slider, the 1997/2019 aerial comparison, and ways in |
 | `story.html` | The story, one year at a time, with a photo for each |
 | `walk.html` | The History Walk on a Google map, with audio and I Spy clues |
-| `people.html` | Founders and neighbors |
 | `humans.html` | *Humans of Herriman*: how the oral history project came to be, and excerpts from the interviews |
 | `artifacts.html` | Letters, maps, signs, buildings, and the 1997 and 2019 aerial photos |
 | `trail.html`, `sheep.html`, `ditch.html` | Games: The Locust Trail, Bring in the Sheep, and Water Turn |

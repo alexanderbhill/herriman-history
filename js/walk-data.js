@@ -37,8 +37,8 @@ window.STOPS=[
    "Meet Thomas Butterfield, the man who found the water.",
    "He was born in Farmington, Maine, in 1811. He and his wife, Mary Jane Parker, joined the Church of Jesus Christ of Latter-day Saints and moved west with it, first to Ohio, then Missouri and Illinois, and at last to Utah. This monument tells a family story about the Ohio years. Thomas lent money to Joseph Smith, and when the loan came due, he wouldn’t take Joseph’s favorite black horse as payment. Joseph promised that the family would never want for bread.",
    "The Butterfields reached the Salt Lake Valley in 1849 and farmed near the Jordan River. Thomas didn’t like the water there. In 1851 he went exploring along the Oquirrh Mountains, the range to your west, and found a clear stream coming out of a canyon. It’s called Butterfield Canyon now.",
-   "Butterfield, Henry Harriman and John Jay Stocking each built a log cabin, fenced some land, raised a crop and cut a road up the canyon to haul timber. They called the place Butterfield Settlement. When Harriman left, Butterfield was in charge.",
-   "The monument is newer than the story. A descendant, Bettie “Bessie” Butterfield, had it put up in the fall of 1976, and one of her sons built it. Thomas died in Herriman in April 1890. His name is still all over the map: Butterfield Canyon, Butterfield Creek and Butterfield Park.",
+   "Butterfield, Henry Harriman, and John Jay Stocking each built a log cabin, fenced some land, raised a crop, and cut a road up the canyon to haul timber. They called the place Butterfield Settlement. When Harriman left, Butterfield was in charge.",
+   "The monument is newer than the story. A descendant, Bettie “Bessie” Butterfield, had it put up in the fall of 1976, and one of her sons built it. Thomas died in Herriman in April 1890. His name is still all over the map: Butterfield Canyon, Butterfield Creek, and Butterfield Park.",
    "Now walk back west along Main Street to Pioneer Street, turn right, and head north."
   ],
   "spy": "Find the words “A Man of Great ______.” What’s missing?"
@@ -77,7 +77,7 @@ window.STOPS=[
   "s": [
    "This building has had more lives than almost any other in town. It started out as a military barracks. In the 1950s it became the home of the Herriman Lions Club, the same club that built the park where you started.",
    "When Herriman became a town in 1999, it needed somewhere to work, and this became the first city hall. Herriman grew from about 800 people to more than 40,000 in the years the city was run from here. In 2017 the offices moved to the new City Hall on Main Street.",
-   "After residents asked the city to save the building, it was remodeled, and it reopened in 2026 as the Herriman Community Center. Parts of the original structure were kept. People come here now for senior programs, community events and club meetings.",
+   "After residents asked the city to save the building, it was remodeled, and it reopened in 2026 as the Herriman Community Center. Parts of the original structure were kept. People come here now for senior programs, community events, and club meetings.",
    "The next stretch is the longest one. Go north on Pioneer Street for about a third of a mile to the community garden at 12677 South."
   ],
   "spy": "Find the sign with this building’s name. What is it called today?"
@@ -95,8 +95,8 @@ window.STOPS=[
   "t": "The fort’s mud walls are gone. The two black locusts that marked its gate are still here, grown from seedlings that crossed the plains in a covered wagon.",
   "s": [
    "This is where Herriman became a town. In 1853 about twenty more families came to join the first settlers, which made seventy-one people. Church leaders were telling outlying settlements to “fort in,” and on May 6, 1855, work began on Fort Herriman, where the community garden is now.",
-   "Every grown man paid a ten-dollar tax, and workers earned a dollar and a half a day. The walls were mud, gravel, grass and straw, about seven feet tall on three sides. The east wall only ever got to three feet. People don’t agree on how big the fort was. Estimates run from one acre to five.",
-   "Susannah Kidd Crane was born in Herriman in 1863 and grew up here. She remembered children meeting in the center of the old fort in the evening to play pomp-pull-away, blind man’s bluff and London Bridge until someone called them in.",
+   "Every grown man paid a ten-dollar tax, and workers earned a dollar and a half a day. The walls were mud, gravel, grass, and straw, about seven feet tall on three sides. The east wall only ever got to three feet. People don’t agree on how big the fort was. Estimates run from one acre to five.",
+   "Susannah Kidd Crane was born in Herriman in 1863 and grew up here. She remembered children meeting in the center of the old fort in the evening to play pomp-pull-away, blind man’s bluff, and London Bridge until someone called them in.",
    "No battle was ever fought here. In 1858, as an army marched toward Utah, the settlers were told to leave, and they did. When they came back, they laid out a proper town and named it Herriman, after Henry Harriman.",
    "Now find the two black locust trees. They marked the gate. The Stocking family is said to have brought eight seedlings across the plains, and these are the two that lived. They’ve been here longer than any building in town.",
    "The stone monument went up in 1933. It gives five men credit for the fort. Local historians say it was really the work of the whole community, and that some of the five may not have helped at all. Even monuments can get things wrong.",

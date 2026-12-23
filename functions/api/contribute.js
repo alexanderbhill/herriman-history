@@ -9,7 +9,7 @@ export async function onRequestPost({ request, env }) {
   try { b = await request.json(); } catch { return json({ error: 'That didn’t come through correctly.' }, 400); }
   if (b.website) return json({ ok: true }); // filled in by a bot
   const story = clean(b.story, 8000), name = clean(b.name, 120), email = clean(b.email, 200);
-  if (!story || !name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || b.ok !== true) return json({ error: 'Please fill in your name, email and story, and check the permission box.' }, 400);
+  if (!story || !name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || b.ok !== true) return json({ error: 'Please fill in your name, email, and story, and check the permission box.' }, 400);
   const photo = typeof b.photo === 'string' && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(b.photo) && b.photo.length <= 1500000 ? b.photo : null;
 
   // A few submissions per person per day. Only a salted one-day hash of the address is kept.

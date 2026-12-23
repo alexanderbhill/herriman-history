@@ -27,7 +27,7 @@
   function show(i,zoom){cur=i;stop();var s=S[i];
     panel.innerHTML='<img class="ph" src="/images/'+s.img+'.jpg" alt="'+s.alt+'"><div class="b"><div class="n">Stop '+(i+1)+' of '+S.length+'</div><h3>'+s.n+'</h3><p class="ad">'+s.a+'</p><p>'+s.t+'</p>'+
       '<label class="spy"><input type="checkbox" '+(done.indexOf(i)>-1?'checked':'')+'><span><b>I Spy:</b> '+s.spy+'</span></label>'+
-      '<div class="acts">'+(talk?'<button class="btn" type="button" id="say">Listen</button>':'')+'<a class="btn line" id="read" href="#stop-'+(i+1)+'">Read the full story</a><a class="btn line" href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination='+s.ll.join(',')+'">Directions</a></div>'+
+      '<div class="acts">'+(talk?'<button class="btn" type="button" id="say">Listen</button>':'')+'<a class="btn line" id="read" href="#stop-'+(i+1)+'">Read the full story</a><a class="btn line" href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination='+s.ll.join(',')+'" target="_blank" rel="noopener">Directions</a></div>'+
       '<div class="step"><button class="link" type="button" id="pv" '+(i?'':'disabled')+'>Previous stop</button><button class="link" type="button" id="nx" '+(i<S.length-1?'':'disabled')+'>Next stop</button></div></div>';
     panel.scrollTop=0;
     panel.querySelector('#pv').onclick=function(){show(i-1,true);};panel.querySelector('#nx').onclick=function(){show(i+1,true);};

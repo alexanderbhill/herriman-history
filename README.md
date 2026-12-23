@@ -12,25 +12,26 @@ The history of Herriman, Utah, from a clear creek and three log cabins to a city
 | `story.html` | The story, one year at a time, with a photo for each |
 | `walk.html` | The History Walk on a Google map, with audio and I Spy clues |
 | `people.html` | Founders and neighbors |
-| `artifacts.html` | Letters, maps, signs and buildings |
-| `learn.html` | Printables, quiz, myths, class questions and research links |
+| `artifacts.html` | Letters, maps, signs, buildings, and the 1997 and 2019 aerial photos |
+| `resources.html` | Printables, quiz, myths, class questions, and research links |
 | `books.html` | Both books, and *Humans of Herriman* as a PDF |
-| `contribute.html` | Form for photos, stories and corrections |
+| `contribute.html` | Form for photos, stories, and corrections |
 | `sources.html` | Sources and photo credits |
 
 ## How it's built
 
-Plain HTML, CSS and JavaScript. No build step.
+Plain HTML, CSS, and JavaScript. No build step.
 
 ```
 css/site.css            all styles
-js/scene.js             the drawing behind the year slider
+js/scene.js             the moving picture behind the year slider
+js/scene-data.js        streets, creek, houses, and landmarks, placed from real coordinates
 js/walk-data.js         the six walk stops: text, coordinates, clues
 js/walk.js              the map and pins
-js/artifacts-data.js    titles, notes and credits for the artifacts
+js/artifacts-data.js    titles, notes, and credits for the artifacts
 js/quiz.js              quiz questions
 functions/api/          saves submissions from the contribute form
-images/                 photos, maps and the logo
+images/                 photos, maps, the logo, and the painted terrain for the home page
 downloads/              printable PDFs and the book
 wrangler.toml           connects the form to its Cloudflare D1 database
 ```
@@ -41,17 +42,17 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 
 ## Sources
 
-- Andrew Jenson, *Encyclopedic History of the Church of Jesus Christ of Latter-day Saints* (Deseret News, 1941), p. 333. Settlement, population of 71, 1858 move and leadership.
+- Andrew Jenson, *Encyclopedic History of the Church of Jesus Christ of Latter-day Saints* (Deseret News, 1941), p. 333. Settlement, population of 71, 1858 move, and leadership.
 - [Fort Herriman monument](https://www.hmdb.org/m.asp?m=35032), Utah Pioneer Trails and Landmarks Association and Daughters of Utah Pioneers, 1933.
 - [Pioneer Rock Church marker](https://www.hmdb.org/m.asp?m=35031), Daughters of Utah Pioneers no. 282, 1963.
 - [Thomas Butterfield monument](https://www.hmdb.org/m.asp?m=34506), “A Man of Great Courage,” 1976.
-- [Church History Biographical Database](https://history.churchofjesuschrist.org/chd/individual/thomas-jefferson-butterfield-1811?lang=eng), entries for Thomas Jefferson Butterfield, John Jay Stocking, Robert Cowan Petty and McGee Harris. Life dates.
+- [Church History Biographical Database](https://history.churchofjesuschrist.org/chd/individual/thomas-jefferson-butterfield-1811?lang=eng), entries for Thomas Jefferson Butterfield, John Jay Stocking, Robert Cowan Petty, and McGee Harris. Life dates.
 - [Joseph Smith Papers](https://www.josephsmithpapers.org/person/henry-harriman-herriman), biography of Henry Harriman.
 - [Susannah Kidd Crane](https://findagrave.com/memorial/9033784/susannah-crane) and [McGee Harris](https://www.findagrave.com/memorial/62959529/mcgee-harris), Find a Grave, with obituary and family histories.
 - *Herriman Irrigation Co. v. Butterfield Mining & Milling Co.*, [19 Utah 453 (1899)](https://hallapproved.com/ut/cases/supreme/1899/8672005), and *Herriman Irrigation Co. v. Keel*, [25 Utah 96 (1902)](https://hallapproved.com/ut/cases/supreme/1902/8672291).
-- Albert “Bert” Crane, Alice Crane and Eugene Halverson, [“Butterfield Canyon History.”](http://eugenehalverson.blogspot.com/2015/11/butterfield-canyon-history.html) Mining, the canyon trail and the loss of water.
+- Albert “Bert” Crane, Alice Crane, and Eugene Halverson, [“Butterfield Canyon History.”](http://eugenehalverson.blogspot.com/2015/11/butterfield-canyon-history.html) Mining, the canyon trail, and the loss of water.
 - “[Community Profile: Herriman](https://www.deseret.com/1992/3/23/18976193/community-profile-herriman),” *Deseret News*, March 23, 1992. Population in 1940 and 1990, and the earlier incorporation vote.
-- Herriman City, annual comprehensive financial reports. Early history, 1854 harvest, 1870 population and sheep ranching.
+- Herriman City, annual comprehensive financial reports. Early history, 1854 harvest, 1870 population, and sheep ranching.
 - Kaili Sparks, “[The Herriman Chapels](https://www.intermountainhistories.org/items/show/14),” Intermountain Histories, Brigham Young University.
 - “[Herriman Ward](http://ldspioneerarchitecture.blogspot.com/2016/08/herriman-ward.html),” Historic LDS Architecture, 2016.
 - “[Hilda Grabner and the Evacuation of Lark, Utah](https://www.kennecott-groundbreakers.com/stories/hilda-grabner-and-the-evacuation-of-lark-utah),” Kennecott Groundbreakers; and “[Company Towns](https://exhibits.lib.utah.edu/s/ghost-towns/page/company-towns),” University of Utah.
@@ -60,8 +61,10 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 - “[Community Center Opens](https://www.herriman.gov/blog/community-center-opens),” Herriman City, July 20, 2026.
 - “[Herriman, UFA break ground on Fire Station 103](https://www.herrimanjournal.com/2025/11/12/552765/herriman-ufa-break-ground-on-fire-station-103),” *Herriman Journal*, November 12, 2025.
 - “[National Guard Takes Blame for Utah Wildfire](https://www.npr.org/2010/09/20/129986485/national-guard-takes-blame-for-utah-wildfire),” NPR, September 20, 2010; and [KSL.com](https://www.ksl.com/article/28939769/five-property-owners-file-lawsuit-over-2010-fire), 2014.
-- U.S. Census Bureau, decennial censuses for 2000, 2010 and 2020 and 2025 estimate; University of Utah Gardner Institute, [2020 census fact sheet](https://gardner.utah.edu/wp-content/uploads/C2020-Counties-FS-Aug2021.pdf).
-- *Humans of Herriman* (Friends of Herriman, 2026). School closure, cemetery and incorporation memories.
+- U.S. Census Bureau, decennial censuses for 2000, 2010, and 2020, and the 2025 estimate; University of Utah Gardner Institute, [2020 census fact sheet](https://gardner.utah.edu/wp-content/uploads/C2020-Counties-FS-Aug2021.pdf).
+- *Humans of Herriman* (Friends of Herriman, 2026). School closure, cemetery, and incorporation memories.
+- “[New recreation center opens in Herriman](https://www.deseret.com/2011/3/18/20370465/photos-new-recreation-center-open-in-herriman),” *Deseret News*, March 18, 2011.
+- U.S. Geological Survey, [3D Elevation Program](https://www.usgs.gov/3d-elevation-program) and National Map imagery; U.S. Census Bureau, TIGER/Line roads and water, 2025. Used to draw the home page scene.
 - Collected histories of the Herriman Historical Committee, and recollections shared by longtime residents and local historian Claudia Bowles.
 
 ## Photo credits

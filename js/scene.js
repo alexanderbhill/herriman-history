@@ -15,7 +15,7 @@
     {y:1925,l:'1925',c:'Sheep country. A new chapel, a store, and one long road to town.',p:'345 in the ward, 1930'},
     {y:1953,l:'1953',c:'Elevation 4,931. Unincorporated.',p:'Still a farm town'},
     {y:1990,l:'1990',c:'The mine has buried the foothills, and the rest of the valley is getting closer.',p:'885 people'},
-    {y:2000,l:'2000',c:'Neighbors have gone door to door and made it a town.',p:'1,523 people'},
+    {y:2000,l:'2000',c:'Neighbors went door to door, and on June 1, 1999, Herriman became a town.',p:'1,523 people'},
     {y:2010,l:'2010',c:'Ten years later. In September, fire comes over the ridge.',p:'21,785 people'},
     {y:2026,l:'Today',c:'Look for the two trees.',p:'More than 63,000 people'}
   ];

@@ -76,7 +76,7 @@ window.STOPS=[
   "t": "An army barracks, then the Lions Club, then Herriman’s first city hall. The city remodeled it and reopened it in 2026 as a community center.",
   "s": [
    "This building has had more lives than almost any other in town. It started out as a military barracks. In the 1950s it became the home of the Herriman Lions Club, the same club that built the park where you started.",
-   "When Herriman became a town in 1999, it needed somewhere to work, and this became the first city hall. Herriman grew from about 800 people to more than 40,000 in the years the city was run from here. In 2017 the offices moved to the new City Hall on Main Street.",
+   "When Herriman became a town on June 1, 1999, it needed somewhere to work, and this became the first city hall. Herriman grew from about 800 people to more than 40,000 in the years the city was run from here. In 2017 the offices moved to the new City Hall on Main Street.",
    "After residents asked the city to save the building, it was remodeled, and it reopened in 2026 as the Herriman Community Center. Parts of the original structure were kept. People come here now for senior programs, community events, and club meetings.",
    "The next stretch is the longest one. Go north on Pioneer Street for about a third of a mile to the community garden at 12677 South."
   ],

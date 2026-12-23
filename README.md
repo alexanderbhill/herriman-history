@@ -14,7 +14,7 @@ The chapters:
 - **4 · Voices of a growing community:** the *Humans of Herriman* finale (61 interviews, 13 countries, 37 student historians), kids' quiz and pioneer games
 - **Appendices:** full timeline, photo box, research links, ways to get involved, and credits/sources
 
-The blue pioneer-wagon logo (`logo.svg`, `favicon.svg`, `og-image.svg`) is traced from the exact wagon on Herriman's former city flag — three-quarter view, white hoop stripes, rear oval opening, tongue to the left, three spoked wheels. Site colors match the flag: bright wagon blue `#2E8FE6` (darkened to `#0B5FA5`/`#073E6E` where text contrast requires it) on white/`#F4FAFF`, with black `#111111` lettering.
+The blue pioneer-wagon logo (`logo.svg`, `favicon.svg`, `og-image.svg`) is traced from the exact wagon on Herriman's former city flag — three-quarter view, white hoop stripes, rear oval opening, tongue to the left, three spoked wheels. Site colors match the flag: bright wagon blue `#159CD8` (darkened to `#0B5FA5`/`#073E6E` where text contrast requires it) on white/`#F4FAFF`, with black `#111111` lettering.
 
 ## How it's built
 

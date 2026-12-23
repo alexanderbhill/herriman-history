@@ -30,7 +30,7 @@ js/scene-data.js        streets, creek, houses, and landmarks, placed from real 
 js/walk-data.js         the six walk stops: text, coordinates, clues
 js/walk.js              the map and pins
 js/humans-data.js       Humans of Herriman excerpts, quoted from the published book, with page numbers
-js/humans.js            excerpt cards, theme filter, Spanish/English toggle
+js/humans.js            excerpt cards with photos, Spanish/English toggle
 css/humans.css          styles for the Humans of Herriman page
 js/artifacts-data.js    titles, notes, and credits for the artifacts
 js/quiz.js              quiz questions
@@ -84,7 +84,8 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 | Stone farmhouse; Herriman road; Land & Stock certificate | Riverton Historical Society |
 | House at 125 North Pioneer Street | Salt Lake County Archives, Tax Appraisal Photographs, serial 41-690 |
 | Portrait of Thomas Jefferson Butterfield | Church History Biographical Database, The Church of Jesus Christ of Latter-day Saints |
-| Canyon in autumn; City Hall and park; J. Lynn Crane | Courtesy of Herriman City, from Humans of Herriman |
+| Canyon in autumn; City Hall and park; J. Lynn Crane; photos and portraits on the Humans of Herriman page (`images/hoh-*.jpg`) | Courtesy of Herriman City, from *Humans of Herriman* |
+| America 250 Utah Community Project mark (`images/america250-utah.png`) | From the back cover of *Humans of Herriman* |
 | Parade float, 1956–57; rock wall | Shared by Herriman City on social media |
 | Map of Utah, 1874 | John Codman, The Mormon Country (New York, 1874). Public domain. |
 | Topographic map | U.S. Geological Survey. Public domain. |

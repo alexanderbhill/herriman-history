@@ -13,7 +13,8 @@ The history of Herriman, Utah, from a clear creek and three log cabins to a city
 | `walk.html` | The History Walk on a Google map, with audio and I Spy clues |
 | `people.html` | Founders and neighbors |
 | `artifacts.html` | Letters, maps, signs, buildings, and the 1997 and 2019 aerial photos |
-| `resources.html` | Printables, quiz, myths, class questions, and research links |
+| `trail.html`, `sheep.html`, `ditch.html` | Games: The Locust Trail, Bring in the Sheep, and Water Turn |
+| `resources.html` | Games, printables, quiz, myths, class questions, and research links |
 | `books.html` | Both books, and *Humans of Herriman* as a PDF |
 | `contribute.html` | Form for photos, stories, and corrections |
 | `sources.html` | Sources and photo credits |
@@ -30,6 +31,7 @@ js/walk-data.js         the six walk stops: text, coordinates, clues
 js/walk.js              the map and pins
 js/artifacts-data.js    titles, notes, and credits for the artifacts
 js/quiz.js              quiz questions
+js/trail.js, js/sheep.js, js/ditch.js   the games (styles are in css/games.css)
 functions/api/          saves submissions from the contribute form
 images/                 photos, maps, the logo, and the painted terrain for the home page
 downloads/              printable PDFs and the book
@@ -65,6 +67,8 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 - *Humans of Herriman* (Friends of Herriman, 2026). School closure, cemetery, and incorporation memories.
 - “[New recreation center opens in Herriman](https://www.deseret.com/2011/3/18/20370465/photos-new-recreation-center-open-in-herriman),” *Deseret News*, March 18, 2011.
 - U.S. Geological Survey, [3D Elevation Program](https://www.usgs.gov/3d-elevation-program) and National Map imagery; U.S. Census Bureau, TIGER/Line roads and water, 2025. Used to draw the home page scene.
+- [Warren Foote Emigrating Company Journal, June to September 1850](https://user.xmission.com/~nelsonb/foote.htm), Church History Library, MS 686; and the Church History Biographical Database entry for [John Jay Stocking](https://history.churchofjesuschrist.org/chd/individual/john-jay-stocking-1806?lang=eng). Used for The Locust Trail.
+- William Clayton, *The Latter-day Saints’ Emigrants’ Guide* (St. Louis, 1848). Distances in The Locust Trail.
 - Collected histories of the Herriman Historical Committee, and recollections shared by longtime residents and local historian Claudia Bowles.
 
 ## Photo credits

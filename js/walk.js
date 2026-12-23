@@ -12,7 +12,7 @@
   function place(){pins.querySelectorAll('.pin,.me,svg.path').forEach(function(e){e.remove();});
     var w=box.clientWidth,h=box.clientHeight,c=px(view.ll,view.z);function at(ll){var p=px(ll,view.z);return [w/2+p[0]-c[0],h/2+p[1]-c[1]];}
     var corner=[40.51420,-112.03300],line=[S[0].ll,S[1].ll,corner,S[2].ll,S[3].ll,S[4].ll,[40.52430,-112.03300],S[5].ll].map(function(l){return at(l).map(Math.round).join(',');}).join(' ');
-    pins.insertAdjacentHTML('beforeend','<svg class="path" aria-hidden="true"><polyline points="'+line+'" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/><polyline points="'+line+'" fill="none" stroke="#b3420f" stroke-width="4.500" stroke-dasharray="1 9" stroke-linecap="round"/></svg>');
+    pins.insertAdjacentHTML('beforeend','<svg class="path" aria-hidden="true"><polyline points="'+line+'" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/><polyline points="'+line+'" fill="none" stroke="#123f70" stroke-width="4.500" stroke-dasharray="1 9" stroke-linecap="round"/></svg>');
     S.forEach(function(s,i){var p=at(s.ll),b=document.createElement('button');b.type='button';b.className='pin'+(i===cur?' on':'')+(done.indexOf(i)>-1?' done':'');b.style.left=p[0]+'px';b.style.top=p[1]+'px';b.setAttribute('aria-label','Stop '+(i+1)+': '+s.n);
       b.innerHTML='<svg viewBox="0 0 42 50"><path class="bg" stroke="#fff" stroke-width="2.500" d="M21 48C10 33 3 27 3 19a18 18 0 0 1 36 0c0 8-7 14-18 29z"/><text x="21" y="26.500" text-anchor="middle" fill="#fff" font-family="Public Sans,Arial" font-weight="700" font-size="20">'+(i+1)+'</text></svg>';
       b.addEventListener('click',function(){show(i,true);});pins.appendChild(b);});

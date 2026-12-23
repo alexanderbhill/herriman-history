@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 196" role="img" aria-label="Herriman History: a covered wagon rolling between two locust trees below a mountain ridge">
+<g fill="#36454f"><path id="t" d="M28 188c11-3 15-9 16-21l4-93-17-23h13l13 17 13-17h13L66 74l4 93c1 12 5 18 16 21z"/><use href="#t" x="126"/></g>
+<g fill="#3f7a22"><path id="c" d="M20 40c-9-1-14-9-11-17 2-6 8-9 14-8 3-9 14-14 25-10 7-6 19-5 24 3 11-2 20 5 19 14 8 3 11 11 7 18-4 6-12 8-19 5-5 7-15 8-21 4-6 5-17 4-21-3-6 3-14 1-17-6z"/><use href="#c" x="126"/></g>
+<path fill="#9aa765" d="M2 121l34-24 14 9 28-28 13 12 14-9 18-23 19 25 10-7 16 17 13-8 27 24 30 13-40-1-60-4-86 2z"/>
+<path fill="#3f7a22" d="M0 130l36-17 15 8 25-22 17 12 17-9 14-17 19 19 13-6 16 15 16-6 21 14 31 10-34-1-18-8-17 7-18-11-13 6-18-14-13 17-18-3-15 8-15-8-22 14-16-7z"/>
+<g fill="none" stroke="#2a6ca6" stroke-width="4.200" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#fff" d="M84 158c-9-14-10-31-4-43 5-6 13-6 17-1 4-6 12-7 17-2 5-5 13-4 17 1 5-5 13-4 18 2 6 12 6 29 0 43z"/>
+<path d="M97 114c-6 13-6 29-1 44M114 112c-3 14-3 31 0 46M131 113c4 14 4 30 1 45"/></g>
+<path fill="#2a6ca6" d="M78 157h77l-4 13H83zM154 163l18 3v5l-19-2z"/>
+<g fill="#fff" stroke="#2a6ca6" stroke-width="4"><circle cx="97" cy="176" r="12.500"/><circle cx="137" cy="176" r="12.500"/></g>
+<path stroke="#2a6ca6" stroke-width="2.200" d="M97 164v24M85 176h24M88.500 167.500l17 17M105.500 167.500l-17 17M137 164v24M125 176h24M128.500 167.500l17 17M145.500 167.500l-17 17"/>
+</svg>

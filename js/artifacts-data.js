@@ -1,0 +1,192 @@
+/* Artifacts gallery: [image, group, title, note, credit] */
+window.ARTIFACTS=[
+ [
+  "herriman-postmark",
+  "paper",
+  "A letter from Herriman, 1894",
+  "Postmarked November 29, 1894, and mailed to Mrs. Emma Jenson in Salt Lake City. The stamp cost two cents.",
+  ""
+ ],
+ [
+  "land-stock-certificate",
+  "paper",
+  "Fort Herriman Land & Stock Company",
+  "A certificate for one thousand shares, issued in October 1909.",
+  "Riverton Historical Society"
+ ],
+ [
+  "harriman-obituary",
+  "paper",
+  "“The Late President Herriman”",
+  "An 1891 tribute to Henry Harriman. The writer says Harriman himself told him which spelling was right.",
+  ""
+ ],
+ [
+  "school-play-1937",
+  "town",
+  "“Herriman Students To Present Play”",
+  "The cast of a school play in 1937. The file is labeled “A Witch in a Toy Shop.”",
+  "Newspaper clipping"
+ ],
+ [
+  "entering-herriman-1953",
+  "signs",
+  "Entering Herriman",
+  "Elevation 4,931, and still unincorporated. About 1953.",
+  ""
+ ],
+ [
+  "lark-harriman-sign",
+  "signs",
+  "Lark 5, Harriman 9",
+  "A 1950s road sign with the old spelling. Lark was torn down in 1978.",
+  ""
+ ],
+ [
+  "scout-troop-138",
+  "town",
+  "Troop 138",
+  "A Boy Scout uniform with Herriman patches.",
+  ""
+ ],
+ [
+  "parade-1956",
+  "town",
+  "The Herriman parade",
+  "A float in 1956 or 1957.",
+  "Shared by Herriman City"
+ ],
+ [
+  "map-herriman-plat",
+  "maps",
+  "“Herriman City,” on paper",
+  "A detail from an old survey map. The dates beside the settlers’ names are from the 1870s and 1880s. Look for A. Kidd and J. R. Stocking.",
+  ""
+ ],
+ [
+  "map-jordan-valley",
+  "maps",
+  "Valley of the Jordan",
+  "An early map with creeks labeled Herriman and Butterfield on the west side of the valley.",
+  ""
+ ],
+ [
+  "codman-1874",
+  "maps",
+  "Utah in a travel book, 1874",
+  "A map from John Codman’s <i>The Mormon Country</i>. Harriman and Butterfield are both on it, south of the lake.",
+  "John Codman, The Mormon Country, 1874"
+ ],
+ [
+  "map-1936",
+  "maps",
+  "Every building in town, 1936",
+  "Each black square is a building. The cross at the top is the cemetery.",
+  ""
+ ],
+ [
+  "county-map",
+  "maps",
+  "Salt Lake County",
+  "A large promotional map with engraved buildings and a Union Pacific shield.",
+  ""
+ ],
+ [
+  "map-topo",
+  "maps",
+  "Herriman on a topographic map",
+  "The town is a few blocks, and the creek runs past the north side.",
+  "U.S. Geological Survey"
+ ],
+ [
+  "stone-home-family",
+  "places",
+  "A big family and a rock house",
+  "Everyone came outside for this one.",
+  ""
+ ],
+ [
+  "stone-farmhouse",
+  "places",
+  "Rock farmhouse",
+  "Believed to be the Dansie home, west of town. The city plans to restore the Dansie house and build a historic park around it.",
+  "Riverton Historical Society"
+ ],
+ [
+  "rock-wall",
+  "places",
+  "How to build a rock wall",
+  "The corner of a rock home, where you can see how two walls were joined.",
+  "Shared by Herriman City"
+ ],
+ [
+  "rock-church",
+  "places",
+  "The Pioneer Rock Church",
+  "Built in 1879 and gone today. A marker stands at the site.",
+  ""
+ ],
+ [
+  "butterfield-store",
+  "places",
+  "The Butterfield store",
+  "A woman stands in the doorway.",
+  ""
+ ],
+ [
+  "butterfield-home",
+  "places",
+  "Thomas Solomon Butterfield home",
+  "A frame house behind a picket fence.",
+  ""
+ ],
+ [
+  "house-125-pioneer",
+  "places",
+  "125 North Pioneer Street",
+  "Built about 1883 and photographed for the county tax rolls about 1938. The man at the right is holding a chalkboard with the tax number. The house is gone.",
+  "Salt Lake County Archives, Tax Appraisal Photographs, serial 41-690"
+ ],
+ [
+  "herriman-merc",
+  "places",
+  "The Herriman Merc",
+  "One gas pump, a fire siren on the roof, and candy.",
+  ""
+ ],
+ [
+  "herriman-road",
+  "signs",
+  "The road to town",
+  "Early cars under the trees.",
+  "Riverton Historical Society"
+ ],
+ [
+  "highway-snow",
+  "signs",
+  "The Herriman highway in winter",
+  "Mid-1930s.",
+  ""
+ ],
+ [
+  "cemetery-early",
+  "places",
+  "The cemetery",
+  "Its early years, on open, rocky ground.",
+  ""
+ ],
+ [
+  "dansie-monument",
+  "places",
+  "Dansie monument",
+  "For James and Robert Dansie, whose family came early and stayed.",
+  ""
+ ],
+ [
+  "blackridge-2009",
+  "places",
+  "Digging Blackridge Reservoir",
+  "Under construction in 2009.",
+  ""
+ ]
+];

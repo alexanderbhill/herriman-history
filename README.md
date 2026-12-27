@@ -39,7 +39,7 @@ js/quiz.js              quiz questions
 js/trail.js, js/sheep.js, js/ditch.js   the games (styles are in css/games.css)
 images/                 photos, maps, and the logo
 images/years/           the home page picture for each year, all from one camera (-s is the smaller size)
-downloads/              printable PDFs and the book
+downloads/              printable PDFs (including the History Walk brochure, a tri-fold) and the book
 wrangler.toml           Cloudflare Pages settings
 ```
 

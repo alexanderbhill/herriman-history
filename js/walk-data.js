@@ -4,8 +4,8 @@ window.STOPS=[
   "n": "Main Street Park and the old town square",
   "a": "Herriman Main Street, by the old fire station (5916 W)",
   "ll": [
-   40.5143,
-   -112.0315
+   40.5144,
+   -112.03148
   ],
   "img": "old-school",
   "alt": "The old Herriman Elementary School, a long building with a peaked entrance",
@@ -26,8 +26,8 @@ window.STOPS=[
   "n": "Thomas Butterfield monument",
   "a": "Main Street near 5800 West, north side",
   "ll": [
-   40.51395,
-   -112.0289
+   40.51428,
+   -112.029
   ],
   "img": "thomas-butterfield-portrait",
   "alt": "Portrait of Thomas Jefferson Butterfield",
@@ -47,8 +47,8 @@ window.STOPS=[
   "n": "Pioneer Rock Church marker",
   "a": "13071 S Pioneer Street, just north of Main Street",
   "ll": [
-   40.51497,
-   -112.03275
+   40.51495,
+   -112.0328
   ],
   "img": "rock-church",
   "alt": "The stone Pioneer Rock Church with a tall poplar beside it",
@@ -67,8 +67,8 @@ window.STOPS=[
   "n": "Herriman Community Center",
   "a": "13011 S Pioneer Street",
   "ll": [
-   40.5158,
-   -112.0327
+   40.51546,
+   -112.03265
   ],
   "img": "first-city-council",
   "alt": "Herriman’s first town council",
@@ -77,7 +77,7 @@ window.STOPS=[
   "s": [
    "This building has had more lives than almost any other in town. It started out as a military barracks. In the 1950s it became the home of the Herriman Lions Club, the same club that built the park where you started.",
    "When Herriman became a town on June 1, 1999, it needed somewhere to work, and this became the first city hall. Herriman grew from about 800 people to more than 40,000 in the years the city was run from here. In 2017 the offices moved to the new City Hall on Main Street.",
-   "After residents asked the city to save the building, it was remodeled, and it reopened in 2026 as the Herriman Community Center. Parts of the original structure were kept. People come here now for senior programs, community events, and club meetings.",
+   "After residents asked the city to save the building, it was remodeled, and it reopened in 2026 as the Herriman Community Center. Parts of the original structure were kept. People come here now for English classes, community events, and club meetings.",
    "The next stretch is the longest one. Go north on Pioneer Street for about a third of a mile to the community garden at 12677 South."
   ],
   "spy": "Find the sign with this building’s name. What is it called today?"
@@ -86,8 +86,8 @@ window.STOPS=[
   "n": "Fort Herriman and the locust trees",
   "a": "12677 S Pioneer Street, at the community garden",
   "ll": [
-   40.5207,
-   -112.03275
+   40.52072,
+   -112.03282
   ],
   "img": "fort-marker-road",
   "alt": "The Fort Herriman monument seen from across the road, beside tall evergreens",
@@ -108,8 +108,8 @@ window.STOPS=[
   "n": "Herriman Cemetery",
   "a": "12465 S Pioneer Street",
   "ll": [
-   40.5243,
-   -112.0336
+   40.52492,
+   -112.0337
   ],
   "img": "cemetery-early",
   "alt": "An early photo of the Herriman Cemetery on open, rocky ground",

@@ -10,7 +10,7 @@ The history of Herriman, Utah, from a clear creek and three log cabins to a city
 |---|---|
 | `index.html` | Splash with the year slider, the 1997/2019 aerial comparison, and ways in |
 | `story.html` | The story, one year at a time, with a photo for each |
-| `walk.html` | The History Walk on a Google map, with audio and I Spy clues |
+| `walk.html` | The History Walk on a map you can drag and zoom, with audio and I Spy clues |
 | `humans.html` | *Humans of Herriman*: how the oral history project came to be, and excerpts from the interviews |
 | `artifacts.html` | Letters, maps, signs, buildings, and the 1997 and 2019 aerial photos |
 | `trail.html`, `sheep.html`, `ditch.html` | Games: The Locust Trail, Bring in the Sheep, and Water Turn |
@@ -29,17 +29,20 @@ js/scene.js             the moving picture behind the year slider
 js/scene-data.js        streets, creek, houses, and landmarks, placed from real coordinates
 js/walk-data.js         the six walk stops: text, coordinates, clues
 js/walk.js              the map and pins
+js/walk-map.js          streets, buildings and parks around the walk, from OpenStreetMap
+lib/leaflet/            Leaflet 1.9.4, which moves and zooms the map
 js/humans-data.js       Humans of Herriman excerpts, quoted from the published book, with page numbers
 js/humans.js            excerpt cards with photos, Spanish/English toggle
 css/humans.css          styles for the Humans of Herriman page
-js/artifacts-data.js    titles, notes, and credits for the artifacts
+js/artifacts-data.js    titles, notes, and credits for the artifacts built into the site
 js/quiz.js              quiz questions
 js/trail.js, js/sheep.js, js/ditch.js   the games (styles are in css/games.css)
-functions/api/          saves submissions from the contribute form
-images/                 photos, maps, the logo, and the painted terrain for the home page
+images/                 photos, maps, the logo, and the terrain for the home page (land-today is satellite imagery with every building raised from its outline)
 downloads/              printable PDFs and the book
-wrangler.toml           connects the form to its Cloudflare D1 database
+wrangler.toml           Cloudflare Pages settings
 ```
+
+New artifacts and captions are added at alexanderbhill.com/admin, and contact messages go there too.
 
 Every push to `main` publishes to Cloudflare Pages. Pushes to other branches get their own preview address.
 
@@ -47,6 +50,8 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 
 ## Sources
 
+- U.S. Department of Agriculture aerial photos (NAIP) and U.S. Geological Survey elevation, by way of The National Map. The home page in 2026.
+- [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License. Building, park and cemetery outlines, and the map on the walk.
 - Andrew Jenson, *Encyclopedic History of the Church of Jesus Christ of Latter-day Saints* (Deseret News, 1941), p. 333. Settlement, population of 71, 1858 move, and leadership.
 - [Fort Herriman monument](https://www.hmdb.org/m.asp?m=35032), Utah Pioneer Trails and Landmarks Association and Daughters of Utah Pioneers, 1933.
 - [Pioneer Rock Church marker](https://www.hmdb.org/m.asp?m=35031), Daughters of Utah Pioneers no. 282, 1963.
@@ -93,5 +98,7 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 | All other photographs and maps | From community files. If one is yours, or you know who took it, please [tell us](https://herrimanhistory.alexanderbhill.com/contribute) so we can credit it properly. |
 
 ## Corrections and contributions
+
+The contribute form sends to the inbox at alexanderbhill.com/admin, along with the forms on the author’s other sites.
 
 Use the [contribute page](https://herrimanhistory.alexanderbhill.com/contribute) or open an issue here. Please say where your information came from.

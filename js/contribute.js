@@ -10,7 +10,7 @@
     if(!d.get('ok')){say('Please check the box about permission.','err');f.ok.focus();return;}
     b.disabled=true;say('Sending…');var p=f.photo.files[0];
     (p?shrink(p).catch(function(){throw new Error('That picture couldn’t be read. Try a JPG or PNG, or send without it.');}):Promise.resolve('')).then(function(img){
-      return fetch('/api/contribute',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:d.get('kind'),story:d.get('story'),name:d.get('name'),email:d.get('email'),credit:d.get('credit'),website:d.get('website'),ok:true,photo:img,file:p?p.name:''})});
+      return fetch('https://alexanderbhill.com/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:d.get('kind'),message:d.get('story'),name:d.get('name'),email:d.get('email'),credit:d.get('credit'),website:d.get('website'),photo:img,file:p?p.name:'',page:location.pathname})});
     }).then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok)throw new Error(j.error||'It didn’t go through. Please try again in a few minutes.');});})
     .then(function(){f.reset();say('Got it. Thank you! We’ll write back if we have questions.','good');})
     .catch(function(x){say(x.message==='Failed to fetch'?'It didn’t go through. Check your connection and try again.':x.message,'err');}).then(function(){b.disabled=false;});});

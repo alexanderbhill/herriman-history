@@ -2,17 +2,17 @@
 window.STOPS=[
  {
   "n": "Main Street Park and the old town square",
-  "a": "Herriman Main Street, by the old fire station (5916 W)",
+  "a": "Main Street Park, by the old fire station (5916 W)",
   "ll": [
-   40.5144,
-   -112.03148
+   40.51475,
+   -112.0316
   ],
   "img": "old-school",
   "alt": "The old Herriman Elementary School, a long building with a peaked entrance",
   "cap": "Herriman Elementary stood here until the 1970s.",
   "t": "This corner was the middle of everything. The school stood where the fire station is now, with an auditorium where neighbors came to watch movies. The Lions Club built the park.",
   "s": [
-   "Welcome to the Herriman History Walk. Over the next hour or so you’ll go about a mile and a quarter, from this corner north along Pioneer Street to the Herriman Cemetery.",
+   "Welcome to the Herriman History Walk. Over the next hour or so you’ll go about a mile and a quarter, from Main Street Park north along Pioneer Street to the Herriman Cemetery.",
    "Start by looking around. For most of Herriman’s history this corner was the middle of everything. If you had stood here in the 1950s, you would have seen Herriman Elementary School where the fire station is. It had an auditorium, and on weekends neighbors went there to watch a movie and catch up.",
    "The school closed in the late 1960s and was torn down. The fire station that replaced it opened in 1978, and now the firefighters have a newer one too, a few blocks away on 12900 South.",
    "Long before Herriman had a city government, it had the Lions Club. Its members built Main Street Park, and for years this was where every party in town happened. The Memorial Day breakfast is still held here.",
@@ -20,7 +20,7 @@ window.STOPS=[
    "Your first stop is a short walk east on Main Street. After that you’ll come back to Pioneer Street and head north. Please stay on the sidewalk, and remember that the old homes along the way are people’s houses.",
    "Ready? Head east on Main Street to the Thomas Butterfield monument, near 5800 West."
   ],
-  "spy": "Find the green bulletin board where the walk starts."
+  "spy": "Find Main Street Park, where the walk starts. Which club built it?"
  },
  {
   "n": "Thomas Butterfield monument",

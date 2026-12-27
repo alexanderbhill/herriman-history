@@ -26,7 +26,7 @@ Plain HTML, CSS, and JavaScript. No build step.
 ```
 css/site.css            all styles
 js/scene.js             the moving picture behind the year slider
-js/scene-data.js        streets, creek, houses, and landmarks, placed from real coordinates
+js/scene-data.js        camera, streets, creek, and landmarks, placed from real coordinates
 js/walk-data.js         the six walk stops: text, coordinates, clues
 js/walk.js              the map and pins
 js/walk-map.js          streets, buildings and parks around the walk, from OpenStreetMap
@@ -37,7 +37,8 @@ css/humans.css          styles for the Humans of Herriman page
 js/artifacts-data.js    titles, notes, and credits for the artifacts built into the site
 js/quiz.js              quiz questions
 js/trail.js, js/sheep.js, js/ditch.js   the games (styles are in css/games.css)
-images/                 photos, maps, the logo, and the terrain for the home page (land-today is satellite imagery with every building raised from its outline)
+images/                 photos, maps, and the logo
+images/years/           the home page picture for each year, all from one camera (-s is the smaller size)
 downloads/              printable PDFs and the book
 wrangler.toml           Cloudflare Pages settings
 ```
@@ -50,7 +51,8 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 
 ## Sources
 
-- U.S. Department of Agriculture aerial photos (NAIP) and U.S. Geological Survey elevation, by way of The National Map. The home page in 2026.
+- U.S. Department of Agriculture aerial photos (NAIP) and U.S. Geological Survey elevation, by way of The National Map and Microsoft Planetary Computer (2011, 2014, 2018, and 2024). The home page, every year.
+- [Utah Geospatial Resource Center](https://gis.utah.gov/products/sgid/cadastre/parcels/), Salt Lake County parcels with year built (CC BY 4.0). When each building appears on the home page.
 - [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License. Building, park and cemetery outlines, and the map on the walk.
 - Andrew Jenson, *Encyclopedic History of the Church of Jesus Christ of Latter-day Saints* (Deseret News, 1941), p. 333. Settlement, population of 71, 1858 move, and leadership.
 - [Fort Herriman monument](https://www.hmdb.org/m.asp?m=35032), Utah Pioneer Trails and Landmarks Association and Daughters of Utah Pioneers, 1933.
@@ -105,4 +107,4 @@ Use the [contribute page](https://herrimanhistory.alexanderbhill.com/contribute)
 
 ## After changing a script, style sheet or hero picture
 
-Browsers keep those files for 4 hours. Change the `?v=…` on their links in the `.html` files (and on the hero pictures in `js/scene.js`) so visitors get the new version right away.
+Browsers keep those files for 4 hours. Change the `?v=…` on their links in the `.html` files (and `V` for the yearly pictures in `js/scene.js`) so visitors get the new version right away.

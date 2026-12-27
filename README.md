@@ -102,3 +102,7 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 The contribute form sends to the inbox at alexanderbhill.com/admin, along with the forms on the author’s other sites.
 
 Use the [contribute page](https://herrimanhistory.alexanderbhill.com/contribute) or open an issue here. Please say where your information came from.
+
+## After changing a script, style sheet or hero picture
+
+Browsers keep those files for 4 hours. Change the `?v=…` on their links in the `.html` files (and on the hero pictures in `js/scene.js`) so visitors get the new version right away.

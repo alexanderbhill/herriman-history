@@ -32,7 +32,7 @@
     [[1323,374],'Fire station',1980,1999,-36],[A.mine,'Bingham Canyon Mine',1974,2006,22],[[214,310],'Butterfield Park',1999.4,2030,30],[[1866,358],'Herriman City Cemetery',1996,2030,34],[[1120,600],'J. Lynn Crane Park',2018,2030,34],[A.center,'First city hall',1998.4,2005,56,40],
     [[330,150],'Camp Williams fire',2008.4,2011.6,34],[[1530,560],'Recreation center, 2011',2013,2030,44,40],[[1350,575],'City Hall, 2017',2018,2030,50],[STAIR,'Challenge Staircase, 2026',2023.4,2030,74],[A.fort,'The two black locusts',2021,2030,84],[A.church,'1925 chapel',2018,2030,58]
   ];
-  var IM={};['before','mine','town','today'].forEach(function(n){var i=new Image();i.onload=function(){IM[n]=i;dirty=true;};i.src='/images/land-'+n+'.webp';});
+  var IM={};['before','mine','town','today'].forEach(function(n){var i=new Image();i.onload=function(){IM[n]=i;dirty=true;};i.src='/images/land-'+n+'.webp?v=66269c86';});
   function yearAt(t){var f=t*N,i=Math.min(N-1,Math.floor(f));return STOPS[i].y+(STOPS[i+1].y-STOPS[i].y)*(f-i);}
   function cl(v){return v<0?0:v>1?1:v;}
   function ss(a,b,v){v=cl((v-a)/(b-a));return v*v*(3-2*v);}

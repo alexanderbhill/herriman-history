@@ -16,7 +16,7 @@ The history of Herriman, Utah, from a clear creek and three log cabins to a city
 | `trail.html`, `sheep.html`, `ditch.html` | Games: The Locust Trail, Bring in the Sheep, and Water Turn |
 | `resources.html` | Games, printables, quiz, myths, class questions, and research links |
 | `books.html` | Both books, and *Humans of Herriman* as a PDF |
-| `contribute.html` | Form for photos, stories, and corrections |
+| `participate.html` | Ways to take part, and the form for photos, stories, corrections, and volunteers |
 | `sources.html` | Sources and photo credits |
 
 ## How it's built
@@ -97,13 +97,13 @@ The header and footer are repeated in each HTML file, so a change to the menu ha
 | Map of Utah, 1874 | John Codman, The Mormon Country (New York, 1874). Public domain. |
 | Topographic map | U.S. Geological Survey. Public domain. |
 | Cover of Humans of Herriman | Friends of Herriman, 2026 |
-| All other photographs and maps | From community files. If one is yours, or you know who took it, please [tell us](https://herrimanhistory.alexanderbhill.com/contribute) so we can credit it properly. |
+| All other photographs and maps | From community files. If one is yours, or you know who took it, please [tell us](https://herrimanhistory.alexanderbhill.com/participate) so we can credit it properly. |
 
 ## Corrections and contributions
 
-The contribute form sends to the inbox at alexanderbhill.com/admin, along with the forms on the author’s other sites.
+The form on the Participate page sends to the inbox at alexanderbhill.com/admin, along with the forms on the author’s other sites.
 
-Use the [contribute page](https://herrimanhistory.alexanderbhill.com/contribute) or open an issue here. Please say where your information came from.
+Use the [Participate page](https://herrimanhistory.alexanderbhill.com/participate) or open an issue here. Please say where your information came from.
 
 ## After changing a script, style sheet or hero picture
 

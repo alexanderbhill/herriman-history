@@ -103,3 +103,5 @@ footer{background:var(--dusk);color:#c6d3dc;padding:46px 0 54px;font-size:.95rem
 
 /* game tiles */
 .gm{grid-template-columns:repeat(3,1fr)}a.tile{transition:box-shadow .15s}a.tile:hover{box-shadow:0 8px 26px rgba(18,63,112,.18)}a.tile h3{color:var(--ink)}@media(max-width:900px){.gm{grid-template-columns:1fr}}
+
+.picks{border:0;padding:0;margin:0;display:grid;gap:10px}.picks legend{font-weight:700;padding:0;margin-bottom:8px}.picks legend small{display:block;font-weight:400;color:var(--slate);margin-top:4px}form.give [hidden]{display:none!important}.fine{margin:0;color:var(--slate);font-size:.95rem}#shared{margin:10px 0 0;color:var(--slate);font-size:.95rem}#shared:empty{display:none}#give{scroll-margin-top:90px}

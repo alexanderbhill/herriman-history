@@ -124,37 +124,10 @@
     var y=[[18,-39],[79.4,18.5],[59,41],[-2,-17]];y.forEach(function(a,i){var b=y[(i+1)%4],len=Math.hypot(b[0]-a[0],b[1]-a[1]);o.wall(a,b,i>1?8.6:0,12.4,[222,184,142],win3(len,[[8.9,10.9]],7.5,2.6,TL).concat(i>1?[]:[[0,1,0,1.6,[160,120,88]]]),12);});o.face(y.map(function(q){return [q[0],q[1],12.4];}),wh,null,14);}
   /* a landmark is larger than life while it is featured, then eases to its real size and hands over to the picture behind it */
   function feat(y,a,b,big){return {z:big-(big-1)*ss(b,b+6,y),a:1-ss(b+3,b+7,y),in_:ss(a,a+1.2,y)};}
-  /* The two old black locusts, after the early photograph of the pair: taller than they are wide, a clear gray trunk about a quarter of the height,
-     then a few long limbs reaching up, with dark green leaves and sky between them. The photograph looks east and this picture looks west, so left and right trade places. */
-  function oldLocust(kind){
-    var c=document.createElement('canvas'),g=c.getContext('2d'),S=kind?6151:2707,limbs=[],tips=[],TW=640,TH=1000;c.width=TW+120;c.height=TH;g.translate(60,0);function R(){S=(S*16807)%2147483647;return S/2147483647;}
-    var cx0=320,top=kind?100:52,rx=kind?246:236,cy=kind?440:420,ry=cy-top;
-    function inside(x,y){var a=(x-cx0)/(y>cy?rx*1.02:rx*(.62+.38*(y-top)/ry)),b=(y-cy)/(y>cy?300:ry),t=Math.atan2(b,a);return (a*a+b*b)*(1+.17*Math.sin(t*5+(kind?1:3.4))+.12*Math.sin(t*9+(kind?4:.6)));}
-    /* limbs bend back toward the light and stop at the edge of the crown */
-    function grow(x,y,a,len,w,d){var n=7,i,q=[[x,y,w]];for(i=1;i<=n;i++){a=a*.955+(R()-.5)*.3;x+=Math.sin(a)*len/n;y-=Math.cos(a)*len/n;q.push([x,y,Math.max(1.1,w*(1-i/n*.5))]);if(inside(x,y)>1.02){break;}
-        if(d<5&&i>1&&R()<(d<2?.62:.5))grow(x,y,a+(R()<.5?-1:1)*(.45+R()*.65),len*(.5+R()*.22),w*(.42+R()*.12),d+1);if(d>=2&&R()<.8)tips.push([x,y,a]);}
-      limbs.push([q,d]);tips.push([x,y,a]);if(d<5&&len>46&&inside(x,y)<1){grow(x,y,a-.22-R()*.25,len*.72,w*.5,d+1);grow(x,y,a+.22+R()*.25,len*.72,w*.5,d+1);}}
-    if(kind){/* north tree: one straight trunk, then low side limbs that sweep out */limbs.push([[[322,985,62],[318,930,50],[318,840,45],[322,765,46],[326,735,44]],0]);
-      grow(318,750,-.12,300,30,1);grow(334,745,.2,290,28,1);grow(326,735,.03,330,27,1);grow(306,735,-.75,215,18,2);grow(342,725,.85,230,18,2);grow(312,690,-1.15,190,12,2);grow(346,690,1.2,190,12,2);}
-    else{/* south tree: taller, forking into three with a crooked limb partway up */limbs.push([[[318,985,64],[322,925,48],[324,840,43],[318,775,46],[316,740,44]],0]);
-      grow(312,755,-.1,340,31,1);grow(326,750,.16,320,29,1);grow(300,735,-.42,280,24,1);grow(340,720,.66,215,19,2);grow(296,650,-1,190,14,2);grow(344,640,1.05,185,13,2);}
-    function spray(x,y,a,z,col){/* one compound leaf: paired leaflets along a drooping stem */g.fillStyle=col;for(var i=1;i<=5;i++){var q=i/5,X=x+Math.sin(a)*24*q*z,Y=y-Math.cos(a)*24*q*z+q*q*10*z,n=a+1.5;g.beginPath();g.ellipse(X+Math.sin(n)*4*z,Y-Math.cos(n)*4*z,5.2*z,2.8*z,n-1.9,0,7);g.ellipse(X-Math.sin(n)*4*z,Y+Math.cos(n)*4*z,5.2*z,2.8*z,n-1.2,0,7);g.fill();}}
-    /* leaves hang in separate clumps at the ends of the limbs, light on top and dark beneath, with sky and branches between */
-    var tufts=[];tips.sort(function(a,b){return inside(b[0],b[1])-inside(a[0],a[1]);}).forEach(function(t){if(tufts.every(function(u){return Math.hypot(u[0]-t[0],(u[1]-t[1])*1.25)>50;})&&R()<.93)tufts.push([t[0],t[1],30+R()*17]);});tufts.sort(function(a,b){return a[1]-b[1];});
-    function leaves(n,k,z,dy,lo,hi){tufts.forEach(function(t){for(var i=0;i<n;i++){var a=R()*6.283,q=Math.sqrt(R())*t[2]*k,x=t[0]+Math.cos(a)*q*1.15,y=t[1]+Math.sin(a)*q*.7+dy*t[2],u=cl(.5-Math.sin(a)*q/t[2]*.55+(x-cx0)/1700+(R()-.5)*.4);spray(x,y,a+(R()-.5)*1.4,z*(.75+R()*.5),rgb(mix(lo,hi,u)));}});}
-    leaves(13,1,.86,.16,[18,34,19],[34,56,30]);
-    /* bark: pale gray and furrowed, lit from the left */
-    function line(q,f,col,dx){g.lineCap='round';g.lineJoin='round';g.strokeStyle=col;for(var i=1;i<q.length;i++){g.lineWidth=Math.max(.8,(q[i-1][2]+q[i][2])/2*f);g.beginPath();g.moveTo(q[i-1][0]+dx*q[i-1][2],q[i-1][1]);g.lineTo(q[i][0]+dx*q[i][2],q[i][1]);g.stroke();}}
-    limbs.sort(function(a,b){return b[1]-a[1];});limbs.forEach(function(l){line(l[0],1,'rgb(62,54,47)',0);});limbs.forEach(function(l){if(l[0][0][2]<5)return;line(l[0],.64,'rgb(126,115,102)',-.1);line(l[0],.28,'rgb(166,154,138)',-.2);});
-    limbs.forEach(function(l){var q=l[0];if(q[0][2]<24)return;for(var n=0;n<7;n++){var o=(n/6-.5)*.8;g.strokeStyle=n%2?'rgba(50,43,37,.5)':'rgba(190,180,164,.4)';g.lineWidth=1.8;g.beginPath();q.forEach(function(p,i){g[i?'lineTo':'moveTo'](p[0]+(o+(R()-.5)*.1)*p[2],p[1]);});g.stroke();}});
-    /* roots just showing at the ground */
-    var bx=limbs[limbs.length-1][0][0][0];g.fillStyle='rgb(96,86,75)';g.beginPath();g.moveTo(bx-66,996);g.quadraticCurveTo(bx-34,980,bx-24,925);g.lineTo(bx-10,996);g.moveTo(bx+66,996);g.quadraticCurveTo(bx+34,980,bx+24,925);g.lineTo(bx+10,996);g.fill();
-    leaves(9,.92,.76,-.04,[28,50,26],[58,88,42]);leaves(5,.72,.66,-.26,[56,86,40],[102,132,66]);
-    return c;}
-  var LOC=[oldLocust(0),oldLocust(1)],SAP=locust(5519,.03,0),NOW=new Image(),tint=document.createElement('canvas');
-  /* the pair as they stand today, cut from a photograph taken on Pioneer Street and turned around, since the photograph looks east and this picture looks west */
+  var SAP=locust(5519,.03,0),NOW=new Image(),tint=document.createElement('canvas');
+  /* the grown pair, cut from a photograph taken on Pioneer Street and turned around, since the photograph looks east and this picture looks west */
   NOW.ax=.426;NOW.onload=function(){NOW.ok=1;dirty=true;};NOW.src='/images/locusts-now.webp?v=2';
-  LOC[0].ax=LOC[1].ax=SAP.ax=.5;tint.width=960;tint.height=1000;
+  SAP.ax=.5;tint.width=960;tint.height=1000;
   function putTree(g,im,x,y,h,lit){var q=tint.getContext('2d');q.globalCompositeOperation='source-over';q.clearRect(0,0,960,1000);q.drawImage(im,0,0);q.globalCompositeOperation='source-atop';q.fillStyle='rgba('+[lit[0]*.32,lit[1]*.32,lit[2]*.38].map(Math.round)+','+(1-Math.min(1,(lit[0]+lit[1]+lit[2])/765))*.75+')';q.fillRect(0,0,im.width,im.height);var w=h*im.width/im.height;g.imageSmoothingQuality='high';g.drawImage(tint,0,0,im.width,im.height,x-w*im.ax,y-h*.986,w,h);}
   function cabin(g,x,y,s,a){g.globalAlpha=a;box(g,x,y,s,s*.46,s*.34,'#7a5a3e','#553c28');g.strokeStyle='rgba(40,26,16,.5)';g.lineWidth=Math.max(.5,s*.03);for(var i=1;i<4;i++){g.beginPath();g.moveTo(x-s/2,y-s*.115*i);g.lineTo(x+s/2,y-s*.115*i);g.stroke();}gable(g,x,y,s,s*.46,s*.34,s*.34,'#5d4631','#46331f');g.fillStyle='#1f150d';g.fillRect(x-s*.1,y-s*.32,s*.2,s*.32);g.globalAlpha=1;}
   function puff(x,y,s,a,T){for(var i=0;i<8;i++){var q=((T*.11+i/8)%1);cx.fillStyle='rgba(244,244,244,'+(.34*a*(1-q))+')';cx.beginPath();cx.arc(x+Math.sin(q*4+T*.4)*s*.16+q*s*.7,y-q*s*2.2,s*(.07+q*.22),0,7);cx.fill();}}
@@ -187,10 +160,10 @@
       [[-.72,-.78],[-.42,-.84],[-.1,-.86],[.22,-.84],[.54,-.8],[-.76,-.44],[.7,-.46]].forEach(function(q){cabin(g,x+q[0]*bw,yy+q[1]*d+4*u,11*u,fort);});g.globalAlpha=fort;
       /* the near wall never got higher than three feet */
       wall(x-hw,yy,h*.45,x-17*u,yy,h*.45,[226,202,158]);wall(x+17*u,yy,h*.45,x+hw,yy,h*.45,[226,202,158]);g.globalAlpha=1;});}
-    var gt=y<1854.6?0:.13+.87*ss(1855,1930,y),now=NOW.ok?ss(1960,1982,y):0;
-    if(now)add([0,A.fort[1]+4.5],function(){var p=pt(A.fort),h=76*p[2],x=p[0],yy=p[1]+3*p[2],lt=[lit[0]+(255-lit[0])*night*.6,lit[1]+(255-lit[1])*night*.6,lit[2]+(255-lit[2])*night*.3];g.globalAlpha=now;if(night){var r=g.createRadialGradient(x,yy-h*.55,0,x,yy-h*.55,h*1.1);r.addColorStop(0,'rgba(255,226,170,'+.3*night+')');r.addColorStop(1,'rgba(255,226,170,0)');g.fillStyle=r;g.fillRect(x-h*1.2,yy-h*1.7,h*2.4,h*2.2);}
+    var gt=y<1854.6?0:.13+.87*ss(1855,1930,y),now=NOW.ok?ss(1881,1896,y):0;
+    if(now)add([0,A.fort[1]+4.5],function(){var p=pt(A.fort),h=76*gt*p[2],x=p[0],yy=p[1]+3*p[2],lt=[lit[0]+(255-lit[0])*night*.6,lit[1]+(255-lit[1])*night*.6,lit[2]+(255-lit[2])*night*.3];g.globalAlpha=now;if(night){var r=g.createRadialGradient(x,yy-h*.55,0,x,yy-h*.55,h*1.1);r.addColorStop(0,'rgba(255,226,170,'+.3*night+')');r.addColorStop(1,'rgba(255,226,170,0)');g.fillStyle=r;g.fillRect(x-h*1.2,yy-h*1.7,h*2.4,h*2.2);}
       g.fillStyle='rgba(20,30,16,.34)';g.beginPath();g.ellipse(x+h*.05,yy,h*.56,h*.05,0,0,7);g.fill();putTree(g,NOW,x,yy,h,lt);g.globalAlpha=1;});
-    if(gt&&now<1)[-1,1].forEach(function(q,n){add([0,A.fort[1]+4],function(){var p=pt(A.fort),h=(q<0?74:68)*p[2]*gt,x=p[0]+q*(8+4.5*ss(1870,1905,y))*p[2],yy=p[1]+3*p[2];if(night){var r=g.createRadialGradient(x,yy-h*.55,0,x,yy-h*.55,h*.95);r.addColorStop(0,'rgba(255,226,170,'+.4*night+')');r.addColorStop(1,'rgba(255,226,170,0)');g.fillStyle=r;g.fillRect(x-h,yy-h*1.6,h*2,h*2);}g.fillStyle='rgba(20,30,16,.28)';g.beginPath();g.ellipse(x+h*.08,yy,h*.2,h*.03,0,0,7);g.fill();var big=ss(1885,1910,y),lt=[lit[0]+(255-lit[0])*night*.6,lit[1]+(255-lit[1])*night*.6,lit[2]+(255-lit[2])*night*.3];if(big<1){g.globalAlpha=(1-big)*(1-now);putTree(g,SAP,x,yy,h,lt);}if(big){g.globalAlpha=big*(1-now);putTree(g,LOC[n],x,yy,h,lt);}g.globalAlpha=1;});});
+    if(gt&&now<1)[-1,1].forEach(function(q,n){add([0,A.fort[1]+4],function(){var p=pt(A.fort),h=(q<0?74:68)*p[2]*gt,x=p[0]+q*(8+4.5*ss(1870,1905,y))*p[2],yy=p[1]+3*p[2];if(night){var r=g.createRadialGradient(x,yy-h*.55,0,x,yy-h*.55,h*.95);r.addColorStop(0,'rgba(255,226,170,'+.4*night+')');r.addColorStop(1,'rgba(255,226,170,0)');g.fillStyle=r;g.fillRect(x-h,yy-h*1.6,h*2,h*2);}g.fillStyle='rgba(20,30,16,.28)';g.beginPath();g.ellipse(x+h*.08,yy,h*.2,h*.03,0,0,7);g.fill();var lt=[lit[0]+(255-lit[0])*night*.6,lit[1]+(255-lit[1])*night*.6,lit[2]+(255-lit[2])*night*.3];g.globalAlpha=1-now;putTree(g,SAP,x,yy,h,lt);g.globalAlpha=1;});});
     var rk=win(1873,1879,1921,1925,y);if(rk)add(A.church,function(){var q=feat(y,1873,1886,3.4);q.z=Math.max(q.z,1.7);solid(g,-1301.8,-112.8,1506.9,8,q.z,lit,rk,function(o){o.gable(-9,-6,9,6,0,5.4,4.6,[196,182,156],[124,108,94],function(i,w){return i%2?[[.4,.6,0,3.2,[66,50,40]],[.12,.24,1.6,3.8,GL],[.76,.88,1.6,3.8,GL]]:win3(w,[[1.5,3.9]],4.2,1.2,GL);});});});
     var bf=feat(y,1922,1931,1),bk=ss(1922,1926,y)*(1-ss(1936,1944,y)),town=0;if(bk)add([0,A.church[1]+3],function(){var p=pt(A.church),z=p[2]*.077*(1-.62*ss(1931,1940,y)),wh=rgb(mix(L_([246,243,235]),[255,240,214],night*.45)),br=C([172,108,78]),b2=C([140,86,62]),st=C([176,166,150]),rf=C([104,102,106]),gl=night>.05?rgb(mix(L_([120,134,150]),[255,216,136],night)):C([92,104,120]);g.save();g.globalAlpha=bk;g.translate(p[0]-3.6*p[2],p[1]+2.4*p[2]);g.scale(z,z);
       function P(c,a){g.fillStyle=c;g.beginPath();for(var i=0;i<a.length;i+=2)g[i?'lineTo':'moveTo'](a[i],a[i+1]);g.closePath();g.fill();}
@@ -262,5 +235,5 @@
     requestAnimationFrame(frame);}
   size();ui();setPlay();requestAnimationFrame(frame);
   var order=YR.map(function(_,i){return i;});if(reduce)order.reverse();load(order,'-s',function(){if(k*D>1)load(order,'');});
-  window.__scene={trees:LOC,set:function(v){auto=false;target=null;t=v;dirty=true;ui();setPlay();}};
+  window.__scene={set:function(v){auto=false;target=null;t=v;dirty=true;ui();setPlay();}};
 })();
